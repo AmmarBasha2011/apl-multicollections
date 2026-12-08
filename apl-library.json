@@ -1,0 +1,20 @@
+{
+  "name": "multicollections",
+  "package": "multicollections",
+  "version": "1.0.0",
+  "title": "مكتبة multicollections — مكتبة multicollections للغة APL للغة APL",
+  "description": "مكتبة multicollections للغة APL. كلمات عربية للغة APL تلف حزمة multicollections.",
+  "entry": "multicollections_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "multicollections"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multicollections"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multicollections"
+}
